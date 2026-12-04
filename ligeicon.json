@@ -1,6 +1,6 @@
 {
   "name": "离歌图标包",
-  "description": "图标更新请关注TG频道：@ligeicon ，您当前版本日期为261204",
+  "description": "图标更新请关注TG频道：@ligeicon ，您当前版本日期为261205",
   "icons": [
     {
       "name": "lige",
@@ -2693,6 +2693,10 @@
     {
       "name": "play",
       "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/05icon\/play.png"
+    },
+    {
+      "name": "Proxy",
+      "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/05icon\/Proxy.png"
     },
     {
       "name": "quanqiu(1)",
