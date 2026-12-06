@@ -1,6 +1,6 @@
 {
   "name": "离歌图标包",
-  "description": "图标更新请关注TG频道：@ligeicon ，您当前版本日期为261205",
+  "description": "图标更新请关注TG频道：@ligeicon ，您当前版本日期为261206",
   "icons": [
     {
       "name": "lige",
@@ -2069,6 +2069,10 @@
     {
       "name": "omofun",
       "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/04ProxySoft\/omofun.png"
+    },
+    {
+      "name": "openminds",
+      "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/04ProxySoft\/openminds.png"
     },
     {
       "name": "Oracle",
