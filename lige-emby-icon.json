@@ -1,6 +1,6 @@
 {
   "name": "离歌Emby专用",
-  "description": "图标更新请关注TG频道：@ligeicon ，您当前版本日期为261208",
+  "description": "图标更新请关注TG频道：@ligeicon ，您当前版本日期为261210",
   "icons": [
     {
       "name": "emby",
@@ -2349,6 +2349,10 @@
     {
       "name": "zhipianren2-emby",
       "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/zhipianren2-emby.png"
+    },
+    {
+      "name": "zhixiang-emby",
+      "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/zhixiang-emby.png"
     },
     {
       "name": "zhongchouraise-emby",
