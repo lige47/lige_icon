@@ -136,7 +136,7 @@
     },
     {
       "name": "senplayer",
-      "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/03CNSoft\/senplayer.png"
+      "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/senplayer.png"
     },
     {
       "name": "NAS",
@@ -565,6 +565,10 @@
     {
       "name": "drama-emby",
       "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/drama-emby.png"
+    },
+    {
+      "name": "Driv-emby",
+      "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/Driv-emby.png"
     },
     {
       "name": "DV-emby",
@@ -1615,12 +1619,12 @@
       "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/plus4-emby.png"
     },
     {
-      "name": "Polo-emby",
-      "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/Polo-emby.png"
-    },
-    {
       "name": "polo-emby",
       "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/polo-emby.png"
+    },
+    {
+      "name": "Polo-emby",
+      "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/Polo-emby.png"
     },
     {
       "name": "Porn-emby",
