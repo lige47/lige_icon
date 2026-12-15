@@ -1,6 +1,6 @@
 {
   "name": "离歌图标包",
-  "description": "图标更新请关注TG频道：@ligeicon ，您当前版本日期为261214",
+  "description": "图标更新请关注TG频道：@ligeicon ，您当前版本日期为261215",
   "icons": [
     {
       "name": "lige",
@@ -537,6 +537,14 @@
     {
       "name": "applefitness+",
       "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/03CNSoft\/applefitness%2B.png"
+    },
+    {
+      "name": "AppleIntelligence(1)",
+      "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/03CNSoft\/AppleIntelligence(1).png"
+    },
+    {
+      "name": "AppleIntelligence(2)",
+      "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/03CNSoft\/AppleIntelligence(2).png"
     },
     {
       "name": "AppleIntelligence",
