@@ -1,6 +1,6 @@
 {
   "name": "离歌图标包",
-  "description": "图标更新请关注TG频道：@ligeicon ，您当前版本日期为261220",
+  "description": "图标更新请关注TG频道：@ligeicon ，您当前版本日期为261227",
   "icons": [
     {
       "name": "lige",
@@ -193,6 +193,18 @@
     {
       "name": "NorthKorea",
       "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/01Country\/NorthKorea.png"
+    },
+    {
+      "name": "Pakistan(1)",
+      "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/01Country\/Pakistan(1).png"
+    },
+    {
+      "name": "Pakistan(2)",
+      "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/01Country\/Pakistan(2).png"
+    },
+    {
+      "name": "Pakistan",
+      "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/01Country\/Pakistan.png"
     },
     {
       "name": "Poland(2)",
