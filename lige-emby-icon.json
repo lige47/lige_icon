@@ -1,6 +1,6 @@
 {
   "name": "离歌Emby专用",
-  "description": "图标更新请关注TG频道：@ligeicon ，您当前版本日期为261227",
+  "description": "图标更新请关注TG频道：@ligeicon ，您当前版本日期为261231",
   "icons": [
     {
       "name": "emby",
@@ -1523,12 +1523,12 @@
       "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/own-emby.png"
     },
     {
-      "name": "pandatv-emby",
-      "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/pandatv-emby.png"
-    },
-    {
       "name": "pandaTV-emby",
       "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/pandaTV-emby.png"
+    },
+    {
+      "name": "pandatv-emby",
+      "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/pandatv-emby.png"
     },
     {
       "name": "pandaxiongmao-emby",
@@ -1623,12 +1623,12 @@
       "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/plus4-emby.png"
     },
     {
-      "name": "polo-emby",
-      "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/polo-emby.png"
-    },
-    {
       "name": "Polo-emby",
       "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/Polo-emby.png"
+    },
+    {
+      "name": "polo-emby",
+      "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/polo-emby.png"
     },
     {
       "name": "Porn-emby",
@@ -2369,6 +2369,10 @@
     {
       "name": "zhongying-raise-emby",
       "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/zhongying-raise-emby.png"
+    },
+    {
+      "name": "zhousanwan(1)-emby",
+      "url": "https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/emby\/zhousanwan(1)-emby.png"
     },
     {
       "name": "zhousanwan-emby",
